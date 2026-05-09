@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently pursuing B-tech 4th year in CMR Institute Of Technology<br>I'm looking to collaborate on AWS & Cloud-Based Projects,Open Source Web Development Collaboration,Machine Learning & AI-Driven Comparisons<br>I'm currently learning AWS<br>Ask me about Web Development and Machine Learning <br>
+I'm currently pursuing B-tech 4th year in CMR Institute Of Technology<br>
 
 
 ## 🌐 Socials:
